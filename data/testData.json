@@ -1,0 +1,15 @@
+{
+  "customer": {
+    "prefix": "Ms.",
+    "firstName": "Elisa",
+    "lastName": "Rodriguez",
+    "suffix": "Eng",
+    "email": "elisa.test.qa@example.com",
+    "password": "Password123!"
+  },
+  "product": {
+    "name": "Bolsa de Prueba Viamatica",
+    "sku": "VIA-QA-001",
+    "price": "25.00"
+  }
+}
